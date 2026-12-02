@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ashwithaa Sathish Kumar — Interactive 3D Portfolio
 
 A responsive personal portfolio built with React, Vite, TypeScript, Tailwind CSS, Framer Motion, and Three.js.
@@ -39,3 +40,6 @@ VITE_CONTACT_ENDPOINT=https://formspree.io/f/your-form-id
 `vercel.json` is included for SPA rewrites. Connect the repository to Vercel with:
 - **Build Command:** `npm run build`
 - **Output Directory:** `dist`
+=======
+# PORTFOLIO
+>>>>>>> 605e04b4f40c14fe52463b259167a3bb97a2d9fc
